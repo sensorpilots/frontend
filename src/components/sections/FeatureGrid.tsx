@@ -1,3 +1,12 @@
+import sensorIngestionIcon from '../../assets/icons/Sensor Ingestion Engine.png';
+import aiModelsIcon from '../../assets/icons/Predictive AI Models.png';
+import machineHealthIcon from '../../assets/icons/Machine Health.png';
+import failurePredictionIcon from '../../assets/icons/Failure Prediction.png';
+import anomalyDetectionIcon from '../../assets/icons/Anomaly Detection (2).png';
+import realTimeAnalyticsIcon from '../../assets/icons/Real-Time Analytics.png';
+import assetMonitoringIcon from '../../assets/icons/Asset Monitoring.png';
+import industrialIntegrationsIcon from '../../assets/icons/Industrial Integrations.png';
+
 export default function FeatureGrid() {
   return (
     <>
@@ -20,8 +29,8 @@ export default function FeatureGrid() {
 .fg-top{display:flex;align-items:flex-start;gap:14px;margin-bottom:14px}
 .fg-icon-wrap{width:38px;height:38px;border-radius:8px;border:0.5px solid rgba(16,76,100,0.35);background:rgba(16,76,100,0.12);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:border-color 0.22s,background 0.22s}
 .fg-card:hover .fg-icon-wrap{border-color:rgba(232,112,64,0.45);background:rgba(232,112,64,0.09)}
-.fg-icon-wrap i{font-size:16px;color:rgba(16,76,100,0.9);transition:color 0.22s}
-.fg-card:hover .fg-icon-wrap i{color:#e87040}
+.fg-icon-wrap i,.fg-icon-wrap img{font-size:16px;opacity:0.8;transition:opacity 0.22s}
+.fg-card:hover .fg-icon-wrap i,.fg-card:hover .fg-icon-wrap img{opacity:1}
 .fg-title-block{flex:1;min-width:0}
 .fg-card-proto{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(232,112,64,0.4);margin-bottom:4px;transition:color 0.22s}
 .fg-card:hover .fg-card-proto{color:rgba(232,112,64,0.65)}
@@ -57,9 +66,7 @@ export default function FeatureGrid() {
             <span className="fg-card-num">01</span>
             <div className="fg-top">
               <div className="fg-icon-wrap">
-                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-                  <path d="M1 12 Q4.5 4 9 12 T17 12" stroke="currentColor" strokeWidth="1.2" fill="none" strokeLinecap="round" />
-                </svg>
+                <img src={sensorIngestionIcon} alt="Sensor Ingestion" className="w-[20px] h-[20px] object-contain" />
               </div>
               <div className="fg-title-block">
                 <div className="fg-card-proto">Ingestion</div>
@@ -77,9 +84,7 @@ export default function FeatureGrid() {
             <span className="fg-card-num">02</span>
             <div className="fg-top">
               <div className="fg-icon-wrap">
-                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-                  <polygon points="9,1 16,5.5 16,12.5 9,17 2,12.5 2,5.5" stroke="currentColor" strokeWidth="1.2" fill="none" />
-                </svg>
+                <img src={aiModelsIcon} alt="AI Models" className="w-[20px] h-[20px] object-contain" />
               </div>
               <div className="fg-title-block">
                 <div className="fg-card-proto">AI Models</div>
@@ -97,10 +102,7 @@ export default function FeatureGrid() {
             <span className="fg-card-num">03</span>
             <div className="fg-top">
               <div className="fg-icon-wrap">
-                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-                  <circle cx="9" cy="9" r="7" stroke="currentColor" strokeWidth="1.2" fill="none" />
-                  <circle cx="9" cy="9" r="2.5" stroke="currentColor" strokeWidth="1.2" fill="none" />
-                </svg>
+                <img src={machineHealthIcon} alt="Machine Health" className="w-[20px] h-[20px] object-contain" />
               </div>
               <div className="fg-title-block">
                 <div className="fg-card-proto">Health Scoring</div>
@@ -118,13 +120,7 @@ export default function FeatureGrid() {
             <span className="fg-card-num">04</span>
             <div className="fg-top">
               <div className="fg-icon-wrap">
-                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-                  <circle cx="9" cy="9" r="7" stroke="currentColor" strokeWidth="1.2" fill="none" />
-                  <line x1="9" y1="4" x2="9" y2="7" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" />
-                  <line x1="9" y1="11" x2="9" y2="14" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" />
-                  <line x1="4" y1="9" x2="7" y2="9" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" />
-                  <line x1="11" y1="9" x2="14" y2="9" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" />
-                </svg>
+                <img src={failurePredictionIcon} alt="Failure Prediction" className="w-[20px] h-[20px] object-contain" />
               </div>
               <div className="fg-title-block">
                 <div className="fg-card-proto">Forecasting</div>
@@ -142,10 +138,7 @@ export default function FeatureGrid() {
             <span className="fg-card-num">05</span>
             <div className="fg-top">
               <div className="fg-icon-wrap">
-                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-                  <path d="M9 2 L16 14 L2 14 Z" stroke="currentColor" strokeWidth="1.2" fill="none" strokeLinejoin="round" />
-                  <line x1="9" y1="7" x2="9" y2="11" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" />
-                </svg>
+                <img src={anomalyDetectionIcon} alt="Anomaly Detection" className="w-[20px] h-[20px] object-contain" />
               </div>
               <div className="fg-title-block">
                 <div className="fg-card-proto">Detection</div>
@@ -163,11 +156,7 @@ export default function FeatureGrid() {
             <span className="fg-card-num">06</span>
             <div className="fg-top">
               <div className="fg-icon-wrap">
-                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-                  <rect x="2" y="10" width="3" height="6" rx="0.5" stroke="currentColor" strokeWidth="1.1" fill="none" />
-                  <rect x="7.5" y="5" width="3" height="11" rx="0.5" stroke="currentColor" strokeWidth="1.1" fill="none" />
-                  <rect x="13" y="7" width="3" height="9" rx="0.5" stroke="currentColor" strokeWidth="1.1" fill="none" />
-                </svg>
+                <img src={realTimeAnalyticsIcon} alt="Real-Time Analytics" className="w-[20px] h-[20px] object-contain" />
               </div>
               <div className="fg-title-block">
                 <div className="fg-card-proto">Analytics</div>
@@ -185,9 +174,7 @@ export default function FeatureGrid() {
             <span className="fg-card-num">07</span>
             <div className="fg-top">
               <div className="fg-icon-wrap">
-                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-                  <path d="M1 13 Q3 9 5 13 T9 7 T13 13 T17 9" stroke="currentColor" strokeWidth="1.2" fill="none" strokeLinecap="round" />
-                </svg>
+                <img src={assetMonitoringIcon} alt="Asset Monitoring" className="w-[20px] h-[20px] object-contain" />
               </div>
               <div className="fg-title-block">
                 <div className="fg-card-proto">Monitoring</div>
@@ -205,14 +192,7 @@ export default function FeatureGrid() {
             <span className="fg-card-num">08</span>
             <div className="fg-top">
               <div className="fg-icon-wrap">
-                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-                  <rect x="3" y="3" width="12" height="12" rx="2" stroke="currentColor" strokeWidth="1.2" fill="none" />
-                  <circle cx="9" cy="9" r="2" stroke="currentColor" strokeWidth="1.1" fill="none" />
-                  <line x1="9" y1="2" x2="9" y2="5" stroke="currentColor" strokeWidth="1" strokeLinecap="round" />
-                  <line x1="9" y1="13" x2="9" y2="16" stroke="currentColor" strokeWidth="1" strokeLinecap="round" />
-                  <line x1="2" y1="9" x2="5" y2="9" stroke="currentColor" strokeWidth="1" strokeLinecap="round" />
-                  <line x1="13" y1="9" x2="16" y2="9" stroke="currentColor" strokeWidth="1" strokeLinecap="round" />
-                </svg>
+                <img src={industrialIntegrationsIcon} alt="Industrial Integrations" className="w-[20px] h-[20px] object-contain" />
               </div>
               <div className="fg-title-block">
                 <div className="fg-card-proto">Integrations</div>

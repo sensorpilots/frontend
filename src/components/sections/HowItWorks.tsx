@@ -3,12 +3,18 @@ import { motion, useInView } from 'framer-motion';
 
 import AnimatedCounter from '../AnimatedCounter';
 
+import connectSensorsIcon from '../../assets/icons/Connect Sensors.png';
+import ingestDataIcon from '../../assets/icons/Ingest Data.png';
+import analyzeSignalsIcon from '../../assets/icons/Analyze Signals.png';
+import predictFailuresIcon from '../../assets/icons/Predict Failures.png';
+import optimizeMaintenanceIcon from '../../assets/icons/Optimize Maintenance.png';
+
 const steps = [
-  { num: '01', title: 'Connect Sensors', desc: 'Deploy IoT sensors across machines, lines, and facilities', icon: 'ti-wifi' },
-  { num: '02', title: 'Ingest Data', desc: 'Stream millions of data points into the pipeline in real-time', icon: 'ti-database' },
-  { num: '03', title: 'Analyze Signals', desc: 'AI processes vibration, temperature, pressure, and performance data', icon: 'ti-brain' },
-  { num: '04', title: 'Predict Failures', desc: 'Machine learning models forecast equipment failures with confidence', icon: 'ti-alert-triangle' },
-  { num: '05', title: 'Optimize Maintenance', desc: 'Intelligent scheduling based on predicted health and availability', icon: 'ti-wrench' },
+  { num: '01', title: 'Connect Sensors', desc: 'Deploy IoT sensors across machines, lines, and facilities', icon: connectSensorsIcon },
+  { num: '02', title: 'Ingest Data', desc: 'Stream millions of data points into the pipeline in real-time', icon: ingestDataIcon },
+  { num: '03', title: 'Analyze Signals', desc: 'AI processes vibration, temperature, pressure, and performance data', icon: analyzeSignalsIcon },
+  { num: '04', title: 'Predict Failures', desc: 'Machine learning models forecast equipment failures with confidence', icon: predictFailuresIcon },
+  { num: '05', title: 'Optimize Maintenance', desc: 'Intelligent scheduling based on predicted health and availability', icon: optimizeMaintenanceIcon },
 ];
 
 const metrics = [
@@ -57,11 +63,9 @@ export default function HowItWorks() {
 .hw-step-card{display:flex;align-items:flex-start;gap:16px;padding:20px 24px;border:0.5px solid rgba(255,255,255,0.07);border-radius:12px;background:rgba(255,255,255,0.025);cursor:default;transition:border-color 0.22s,background 0.22s}
 .hw-step-card:hover{border-color:rgba(16,76,100,0.45);background:rgba(16,76,100,0.06)}
 .hw-step-icon{width:40px;height:40px;border-radius:8px;border:0.5px solid rgba(16,76,100,0.35);background:rgba(16,76,100,0.12);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:border-color 0.22s,background 0.22s}
-.hw-step-icon .step-num{font-family:'IBM Plex Sans',sans-serif;font-size:16px;font-weight:700;color:rgba(16,76,100,0.9);transition:color 0.22s}
-.hw-step-card:hover .hw-step-icon .step-num{color:#e87040}
 .hw-step-card:hover .hw-step-icon{border-color:rgba(232,112,64,0.45);background:rgba(232,112,64,0.09)}
-.hw-step-icon i{font-size:18px;color:rgba(16,76,100,0.9);transition:color 0.22s}
-.hw-step-card:hover .hw-step-icon i{color:#e87040}
+.hw-step-icon i,.hw-step-icon img{font-size:18px;opacity:0.8;transition:opacity 0.22s}
+.hw-step-card:hover .hw-step-icon i,.hw-step-card:hover .hw-step-icon img{opacity:1}
 .hw-step-num{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(232,112,64,0.55);margin-bottom:4px}
 .hw-step-title{font-size:15px;font-weight:700;color:#edf2f5;margin-bottom:4px;line-height:1.3}
 .hw-step-desc{font-size:11px;color:rgba(175,205,218,0.38);line-height:1.6}
@@ -104,7 +108,7 @@ export default function HowItWorks() {
                 <div className={i % 2 === 1 ? 'hw-step-right' : ''}>
                   <div className="hw-step-card">
                     <div className="hw-step-icon">
-                      <span className="step-num">{step.num}</span>
+                      <img src={step.icon} alt={step.title} className="w-[22px] h-[22px] object-contain" />
                     </div>
                     <div>
                       <div className="hw-step-num">Step {step.num}</div>

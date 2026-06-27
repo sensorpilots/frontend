@@ -1,10 +1,10 @@
 import { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
-import sensorIngestionIcon from '../../assets/icons/Sensor Ingestion Engine.png';
-import aiModelsIcon from '../../assets/icons/AI Models.png';
-import dataPipelineIcon from '../../assets/icons/Data Pipeline.png';
+import sensorIngestionIcon from '../../assets/icons/sensor Analysis.png';
+import aiModelsIcon from '../../assets/icons/Predictive Maintenance.png';
+import dataPipelineIcon from '../../assets/icons/Anomaly Detection.png';
 import machineHealthIcon from '../../assets/icons/Machine Health.png';
-import industrialIntegrationsIcon from '../../assets/icons/Industrial Integrations.png';
+import industrialIntegrationsIcon from '../../assets/icons/Failure Prediction.png';
 import industrialInsightsIcon from '../../assets/icons/Industrial Insights.png';
 
 const specs = [
@@ -145,7 +145,7 @@ export default function PlatformSpecs() {
                   ? 'bg-primary-dark-teal/10 border-primary-dark-teal/20 group-hover:border-primary-dark-teal/50 group-hover:bg-primary-dark-teal/20'
                   : 'bg-industrial-copper/10 border-industrial-copper/20 group-hover:border-industrial-copper/50 group-hover:bg-industrial-copper/20'
               }`}>
-                <img src={s.icon} alt={s.label} className="w-5 h-5 object-contain" />
+                <img src={s.icon} alt={s.label} className={`${s.label === 'Sensor Ingestion' ? 'w-7 h-7' : 'w-5 h-5'} object-contain`} />
               </div>
 
               {/* Value */}

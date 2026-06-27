@@ -20,7 +20,7 @@ export default function IndustryUseCases() {
 .iu-section-tag{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:rgba(232,112,64,0.65);display:flex;align-items:center;gap:10px;justify-content:center;margin-bottom:22px}
 .iu-section-tag::before,.iu-section-tag::after{content:'';display:block;width:32px;height:1px;background:rgba(232,112,64,0.28)}
 .iu-title{font-size:36px;font-weight:900;color:#edf2f5;text-align:center;line-height:1.1;letter-spacing:-0.02em;margin-bottom:10px}
-.iu-sub{font-size:13px;color:rgba(6, 9, 10, 0.45);text-align:center;max-width:400px;margin:0 auto 56px;line-height:1.65}
+.iu-sub{font-size:13px;color:rgba(175,205,218,0.45);text-align:center;max-width:400px;margin:0 auto 56px;line-height:1.65}
 .iu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .iu-card{position:relative;border:0.5px solid rgba(255,255,255,0.07);border-radius:12px;padding:28px 24px;background:rgba(255,255,255,0.025);overflow:hidden;transition:border-color 0.22s,background 0.22s;cursor:default}
 .iu-card:hover{border-color:rgba(16,76,100,0.45);background:rgba(16,76,100,0.07)}
