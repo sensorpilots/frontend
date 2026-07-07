@@ -62,6 +62,7 @@ export default function PlatformOverview() {
 .nvidia-badge{display:inline-flex;align-items:center;gap:8px;padding:8px 18px;border:0.5px solid rgba(16,76,100,0.35);border-radius:99px;background:rgba(16,76,100,0.07)}
 .nvidia-badge i{font-size:14px;color:#e87040}
 .nvidia-badge span{font-family:'IBM Plex Mono',monospace;font-size:10px;color:rgba(175,205,218,0.38);letter-spacing:0.06em}
+@media (max-width:639px){.pipeline-rail{flex-wrap:wrap;justify-content:center;gap:20px 24px;max-width:320px;margin:0 auto 60px;padding:0}.pipeline-line,.pipeline-line-animated{display:none}}
       `}</style>
 
       <h2 className="sr-only">Platform architecture and intelligence engine — six core AI capabilities from sensor to insight</h2>

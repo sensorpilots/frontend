@@ -46,6 +46,7 @@ export default function FeatureGrid() {
 .fg-bottom-badge{display:inline-flex;align-items:center;gap:8px;padding:8px 18px;border:0.5px solid rgba(16,76,100,0.35);border-radius:99px;background:rgba(16,76,100,0.07)}
 .fg-bottom-badge i{font-size:14px;color:rgba(232,112,64,0.65)}
 .fg-bottom-badge span{font-family:'IBM Plex Mono',monospace;font-size:10px;color:rgba(175,205,218,0.38);letter-spacing:0.07em}
+@media (max-width:639px){.fg-grid{grid-template-columns:1fr}.fg-title{font-size:28px}.fg-card{padding:20px 18px}}
       `}</style>
 
       <h2 className="sr-only">Core features — eight pillars of industrial intelligence</h2>
@@ -63,6 +64,7 @@ export default function FeatureGrid() {
 
         <div className="fg-grid">
           <div className="fg-card">
+            <img src={sensorIngestionIcon} alt="" className="absolute -bottom-6 -right-6 h-[55%] w-auto pointer-events-none opacity-[0.06] object-contain" />
             <span className="fg-card-num">01</span>
             <div className="fg-top">
               <div className="fg-icon-wrap">
@@ -81,6 +83,7 @@ export default function FeatureGrid() {
           </div>
 
           <div className="fg-card">
+            <img src={aiModelsIcon} alt="" className="absolute -bottom-6 -right-6 h-[55%] w-auto pointer-events-none opacity-[0.06] object-contain" />
             <span className="fg-card-num">02</span>
             <div className="fg-top">
               <div className="fg-icon-wrap">
@@ -99,6 +102,7 @@ export default function FeatureGrid() {
           </div>
 
           <div className="fg-card">
+            <img src={machineHealthIcon} alt="" className="absolute -bottom-6 -right-6 h-[55%] w-auto pointer-events-none opacity-[0.06] object-contain" />
             <span className="fg-card-num">03</span>
             <div className="fg-top">
               <div className="fg-icon-wrap">
@@ -117,6 +121,7 @@ export default function FeatureGrid() {
           </div>
 
           <div className="fg-card">
+            <img src={failurePredictionIcon} alt="" className="absolute -bottom-6 -right-6 h-[55%] w-auto pointer-events-none opacity-[0.06] object-contain" />
             <span className="fg-card-num">04</span>
             <div className="fg-top">
               <div className="fg-icon-wrap">
@@ -135,6 +140,7 @@ export default function FeatureGrid() {
           </div>
 
           <div className="fg-card">
+            <img src={anomalyDetectionIcon} alt="" className="absolute -bottom-6 -right-6 h-[55%] w-auto pointer-events-none opacity-[0.06] object-contain" />
             <span className="fg-card-num">05</span>
             <div className="fg-top">
               <div className="fg-icon-wrap">
@@ -153,6 +159,7 @@ export default function FeatureGrid() {
           </div>
 
           <div className="fg-card">
+            <img src={realTimeAnalyticsIcon} alt="" className="absolute -bottom-6 -right-6 h-[55%] w-auto pointer-events-none opacity-[0.06] object-contain" />
             <span className="fg-card-num">06</span>
             <div className="fg-top">
               <div className="fg-icon-wrap">
@@ -171,6 +178,7 @@ export default function FeatureGrid() {
           </div>
 
           <div className="fg-card">
+            <img src={assetMonitoringIcon} alt="" className="absolute -bottom-6 -right-6 h-[55%] w-auto pointer-events-none opacity-[0.06] object-contain" />
             <span className="fg-card-num">07</span>
             <div className="fg-top">
               <div className="fg-icon-wrap">
@@ -189,6 +197,7 @@ export default function FeatureGrid() {
           </div>
 
           <div className="fg-card">
+            <img src={industrialIntegrationsIcon} alt="" className="absolute -bottom-6 -right-6 h-[55%] w-auto pointer-events-none opacity-[0.06] object-contain" />
             <span className="fg-card-num">08</span>
             <div className="fg-top">
               <div className="fg-icon-wrap">

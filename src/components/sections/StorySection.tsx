@@ -40,6 +40,7 @@ export default function StorySection() {
 .st-tl-year{font-family:'IBM Plex Mono',monospace;font-size:9px;color:rgba(232,112,64,0.55);letter-spacing:0.06em;margin-bottom:2px}
 .st-tl-event{font-size:11px;font-weight:700;color:rgba(237,242,245,0.78);margin-bottom:1px}
 .st-tl-detail{font-size:10px;color:rgba(175,205,218,0.32);line-height:1.5}
+@media (max-width:639px){.st-content{grid-template-columns:1fr;gap:40px}.st-title{font-size:28px}}
       `}</style>
 
       <h2 className="sr-only">SensorPilots company story — from factory floor to AI platform</h2>

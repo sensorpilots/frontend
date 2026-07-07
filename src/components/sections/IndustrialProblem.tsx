@@ -53,6 +53,7 @@ export default function IndustrialProblem() {
 .ip-log-ind{width:4px;height:4px;border-radius:50%;background:#e87040;flex-shrink:0}
 .ip-log-name{font-size:11px;color:rgba(237,242,245,0.65)}
 .ip-log-time{font-family:'IBM Plex Mono',monospace;font-size:9px;color:rgba(232,80,50,0.7);letter-spacing:0.05em}
+@media (max-width:639px){.ip-content{grid-template-columns:1fr;gap:40px}.ip-title{font-size:28px}.ip-dash-grid{grid-template-columns:1fr}}
       `}</style>
 
       <h2 className="sr-only">The industrial problem — operations running blind without predictive AI</h2>

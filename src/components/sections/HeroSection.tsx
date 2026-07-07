@@ -28,20 +28,20 @@ export default function HeroSection() {
         }}
       />
 
-      <div className="relative z-20 flex flex-col lg:flex-row items-start gap-12 px-6 md:px-9 pb-4 pt-4">
+      <div className="relative z-20 flex flex-col lg:flex-row items-start gap-12 px-4 sm:px-6 md:px-9 pb-4 pt-4">
         <div className="flex-1 min-w-0">
           <div className="font-mono text-[11px] text-[rgba(200,220,228,0.35)] tracking-[0.08em] uppercase mb-6 flex items-center gap-2 before:content-[''] before:inline-block before:w-[18px] before:h-[1px] before:bg-[rgba(200,220,228,0.25)]">
             Industrial AI Platform
           </div>
            
-          <h1 className="text-[72px] font-black leading-[0.96] text-[#edf2f5] tracking-[0.08em] mb-6">
+          <h1 className="text-[32px] sm:text-[48px] md:text-[72px] font-black leading-[0.96] text-[#edf2f5] tracking-[0.04em] sm:tracking-[0.08em] mb-6">
             <span className="text-primary-dark-teal">Next-Gen Maintenance</span><br />Through Sensor<br />
             <span className="bg-gradient-to-r from-[#c95a20] via-[#f07038] to-[#c04818] bg-clip-text text-transparent">
               Intelligence
             </span>
           </h1>
 
-          <div className="text-[21px] font-extrabold text-[rgba(237,242,245,0.6)] tracking-[-0.02em] mt-6">
+          <div className="text-[16px] sm:text-[19px] md:text-[21px] font-extrabold text-[rgba(237,242,245,0.6)] tracking-[-0.02em] mt-6">
             Predict. Monitor. Optimize
           </div>
 
@@ -49,16 +49,16 @@ export default function HeroSection() {
             Transform vibration, temperature, and machine telemetry data into predictive intelligence that enables proactive maintenance and enhances equipment reliability.
           </p>
 
-          <div className="flex gap-2.5 flex-wrap items-center">
+          <div className="flex gap-2.5 flex-col sm:flex-row items-stretch sm:items-center">
             <Link
               to="/product"
-              className="flex items-center gap-[7px] px-7 py-[13px] bg-[#e87040] hover:bg-[#cf5e30] rounded-lg text-white text-[15px] font-extrabold no-underline transition-all duration-200 hover:-translate-y-[1px]"
+              className="flex items-center justify-center gap-[7px] px-5 sm:px-7 py-[13px] bg-[#e87040] hover:bg-[#cf5e30] rounded-lg text-white text-[15px] font-extrabold no-underline transition-all duration-200 hover:-translate-y-[1px]"
             >
               Start Now
             </Link>
             <Link
               to="/#command-center"
-              className="flex items-center gap-[7px] px-[26px] py-3 border-[1.5px] border-white/20 hover:border-white/48 rounded-lg text-[rgba(237,245,250,0.82)] text-[15px] font-bold no-underline transition-all duration-200 hover:-translate-y-[1px]"
+              className="flex items-center justify-center gap-[7px] px-5 sm:px-[26px] py-3 border-[1.5px] border-white/20 hover:border-white/48 rounded-lg text-[rgba(237,245,250,0.82)] text-[15px] font-bold no-underline transition-all duration-200 hover:-translate-y-[1px]"
             >
               Explore Platform <span className="opacity-65 text-[16px]">›</span>
             </Link>

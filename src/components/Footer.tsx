@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowUpRight, Github, Linkedin, ArrowRight, Facebook, X, Youtube } from 'lucide-react';
+import { ArrowUpRight, Linkedin, ArrowRight, Facebook, X, Youtube } from 'lucide-react';
 
 const PinterestIcon = ({ className }: { className?: string }) => (
   <svg viewBox="0 0 24 24" fill="currentColor" className={className}>
@@ -12,10 +12,8 @@ const footerSections = [
   {
     title: 'Platform',
     links: [
-      { label: 'Product', href: '/product' },
       { label: 'Features', href: '/#features' },
       { label: 'Pricing', href: '/#pricing' },
-      { label: 'API Docs', comingSoon: true },
     ],
   },
   {
@@ -24,7 +22,7 @@ const footerSections = [
       { label: 'Blog', href: '/#blog' },
       { label: 'How It Works', href: '/#how-it-works' },
       { label: 'Use Cases', href: '/#use-cases' },
-      { label: 'Technical Guides', comingSoon: true },
+     
     ],
   },
   {
@@ -94,7 +92,7 @@ export default function Footer() {
             {/* Oversized wordmark */}
             <div className="relative overflow-hidden -mx-6">
               <span
-                className="block text-[clamp(4.5rem,14vw,12rem)] font-black tracking-tighter leading-none text-white/[0.04] select-none whitespace-nowrap px-6 transition-colors duration-700 hover:text-white/[0.07]"
+                className="block text-[clamp(2.5rem,9vw,11rem)] font-black tracking-tighter leading-none text-white/[0.04] select-none whitespace-nowrap px-6 transition-colors duration-700 hover:text-white/[0.07]"
                 style={{ fontFamily: 'system-ui, sans-serif' }}
               >
                 SENSORPILOTS
@@ -126,7 +124,7 @@ export default function Footer() {
             <div className="flex flex-wrap items-center gap-2">
               {[
                 
-                { href: 'https://linkedin.com', icon: Linkedin, label: 'LinkedIn' },
+                { href: 'https://www.linkedin.com/company/sensorpilots1', icon: Linkedin, label: 'LinkedIn' },
                 { href: 'https://www.facebook.com/SensorPilots/', icon: Facebook, label: 'Facebook' },
                 { href: 'https://x.com/SensorPilots', icon: X, label: 'twitter' },
                 { href: 'https://www.pinterest.com/SensorPilots/', icon: PinterestIcon, label: 'Pinterest' },
@@ -171,7 +169,7 @@ export default function Footer() {
                   {section.title}
                 </p>
                 <ul className="space-y-3">
-                  {section.links.map((link: any) => (
+                  {section.links.map((link: { label: string; href: string; comingSoon?: boolean }) => (
                     <li key={link.label}>
                       {link.comingSoon ? (
                         <span className="flex items-center gap-2 text-sm text-soft-industrial-gray/40 cursor-default font-heading tracking-wide">
@@ -204,22 +202,7 @@ export default function Footer() {
           <p className="text-[11px] text-soft-industrial-gray/40 tracking-wide">
             © {new Date().getFullYear()} SensorPilots Inc. All rights reserved.
           </p>
-          <div className="flex items-center gap-1">
-            {[
-              { label: 'Privacy', href: '/privacy' },
-              { label: 'Terms', href: '/terms' },
-            ].map(({ label, href }, i, arr) => (
-              <span key={label} className="flex items-center gap-1">
-                <Link
-                  to={href}
-                  className="text-[11px] text-soft-industrial-gray/40 hover:text-soft-industrial-gray transition-colors px-2 font-heading tracking-wide"
-                >
-                  {label}
-                </Link>
-                {i < arr.length - 1 && <span className="text-white/10">·</span>}
-              </span>
-            ))}
-          </div>
+         
         </div>
       </div>
     </footer>

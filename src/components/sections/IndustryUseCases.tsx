@@ -49,6 +49,7 @@ export default function IndustryUseCases() {
 .iu-stat:last-child{border-right:none}
 .iu-stat-val{font-size:22px;font-weight:900;color:#edf2f5;letter-spacing:-0.02em}
 .iu-stat-lbl{font-family:'IBM Plex Mono',monospace;font-size:9px;color:rgba(175,205,218,0.3);letter-spacing:0.08em;text-transform:uppercase}
+@media (max-width:639px){.iu-grid{grid-template-columns:1fr}.iu-title{font-size:28px}.iu-card{padding:22px 18px}.iu-stat-row{flex-wrap:wrap;justify-content:center}.iu-stat{padding:14px 24px}}
       `}</style>
 
       <h2 className="sr-only">Industry use cases — predictive AI across six industrial sectors</h2>

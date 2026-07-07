@@ -1,6 +1,16 @@
 import { useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Calendar, Clock, BookOpen } from 'lucide-react';
+import img1 from '../assets/icons/Industrial AI Trends_ Predictive Maintenance in 2026.png';
+import img2 from '../assets/icons/Building Resilient Sensor Networks for Smart Factories.png';
+import img3 from '../assets/icons/Predictive Maintenance Strategies That Cut Downtime by 40 Percent.png';
+import img4 from '../assets/icons/Sensor Analytics Best Practices for Heavy Industry.png';
+import img5 from '../assets/icons/The Future of Machine Health Monitoring with AI Prompt.png';
+import img6 from '../assets/icons/Root Cause Detection_ From Alert to Resolution.png';
+import img7 from '../assets/icons/Energy Sector Digital Transformation with Sensor AI.png';
+import img8 from '../assets/icons/Automotive Production Line Intelligence.png';
+import img9 from '../assets/icons/Anomaly Detection at Scale_ Lessons from 100K Sensors.png';
+import img10 from '../assets/icons/The Economics of Predictive Maintenance_ A 2026 Report.png';
 
 interface BlogPost {
   id: string;
@@ -10,7 +20,21 @@ interface BlogPost {
   category: string;
   date: string;
   readTime: string;
+  image?: string;
 }
+
+const blogImages: Record<string, string> = {
+  'Industrial AI Trends_ Predictive Maintenance in 2026.png': img1,
+  'Building Resilient Sensor Networks for Smart Factories.png': img2,
+  'Predictive Maintenance Strategies That Cut Downtime by 40 Percent.png': img3,
+  'Sensor Analytics Best Practices for Heavy Industry.png': img4,
+  'The Future of Machine Health Monitoring with AI Prompt.png': img5,
+  'Root Cause Detection_ From Alert to Resolution.png': img6,
+  'Energy Sector Digital Transformation with Sensor AI.png': img7,
+  'Automotive Production Line Intelligence.png': img8,
+  'Anomaly Detection at Scale_ Lessons from 100K Sensors.png': img9,
+  'The Economics of Predictive Maintenance_ A 2026 Report.png': img10,
+};
 
 interface BlogModalProps {
   post: BlogPost | null;
@@ -67,6 +91,17 @@ export default function BlogModal({ post, onClose }: BlogModalProps) {
               <Calendar className="w-4 h-4" />
               {post.date}
             </div>
+
+            {post.image && blogImages[post.image] && (
+              <div className="w-full h-48 sm:h-64 rounded-lg mb-6 overflow-hidden bg-white/[0.03] flex items-center justify-center">
+                <img
+                  src={blogImages[post.image]}
+                  alt={post.title}
+                  className="w-full h-full object-contain"
+                  loading="lazy"
+                />
+              </div>
+            )}
 
             <div className="h-px bg-white/10 mb-6" />
 

@@ -39,6 +39,7 @@ export default function MissionVision() {
 .mv-bottom-badge{display:inline-flex;align-items:center;gap:8px;padding:8px 18px;border:0.5px solid rgba(16,76,100,0.35);border-radius:99px;background:rgba(16,76,100,0.07)}
 .mv-bottom-badge i{font-size:14px;color:rgba(232,112,64,0.65)}
 .mv-bottom-badge span{font-family:'IBM Plex Mono',monospace;font-size:10px;color:rgba(175,205,218,0.38);letter-spacing:0.07em}
+@media (max-width:639px){.mv-grid{grid-template-columns:1fr}.mv-title{font-size:28px}.mv-card{padding:24px 20px 24px}}
       `}</style>
 
       <h2 className="sr-only">Mission, Vision, and Future — why we exist and where we're going</h2>

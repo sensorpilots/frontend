@@ -8,7 +8,7 @@ const contactDetails = [
   {
     icon: Mail,
     label: 'Email',
-    lines: ['hello@sensorpilots.com', 'support@sensorpilots.com'],
+    lines: [ 'support@sensorpilots.com'],
   },
   {
     icon: Phone,
@@ -285,7 +285,7 @@ export default function ContactForm() {
 
                   <button
                     type="submit"
-                    disabled={state.submitting || !cfToken}
+                    disabled={state.submitting}
                     className="
                       group relative w-full flex items-center justify-center gap-3
                       px-6 py-4 rounded-xl font-semibold text-sm

@@ -11,7 +11,7 @@ const PinterestIcon = ({ className }: { className?: string }) => (
 
 const navLinks = [
   { label: 'Home', href: '/' },
-  { label: 'Product', href: '/product' },
+ 
   { label: 'Features', href: '/#features' },
   { label: 'Pricing', href: '/#pricing' },
   { label: 'About', href: '/#about' },
@@ -33,6 +33,9 @@ export default function Navbar() {
     if (href.startsWith('/#')) {
       const hash = '#' + href.split('#')[1];
       return location.pathname === '/' && location.hash === hash;
+    }
+    if (href === '/') {
+      return location.pathname === '/' && !location.hash;
     }
     return location.pathname === href;
   };
@@ -102,7 +105,7 @@ export default function Navbar() {
             to="/product"
             className="flex items-center gap-[5px] px-3 py-[5px] rounded-full border-[0.5px] border-primary-dark-teal/55 bg-primary-dark-teal text-[12px] text-white no-underline cursor-pointer select-none hover:bg-primary-dark-teal/85 transition-colors"
           >
-            Get Started ⊞
+            SensorPilot Core ⊞
           </Link>
         </div>
 
@@ -142,7 +145,7 @@ export default function Navbar() {
                 to="/product"
                 className="mt-3 flex items-center justify-center gap-2 px-5 py-3 rounded-full border-[0.5px] border-primary-dark-teal/55 bg-primary-dark-teal text-[12px] text-white no-underline hover:bg-primary-dark-teal/85 transition-colors"
               >
-                Get Started ⊞
+                SensorPilot Core ⊞
               </Link>
               <div className="flex items-center justify-center gap-3 mt-4 pt-4 border-t border-white/[0.06]">
                 {[

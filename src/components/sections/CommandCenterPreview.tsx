@@ -99,7 +99,7 @@ export default function CommandCenterPreview() {
             </defs>
           </svg>
 
-          <div className="flex items-center justify-between px-5 py-3 border-b border-white/5 bg-white/[0.03]">
+          <div className="flex items-center justify-between px-4 sm:px-5 py-3 border-b border-white/5 bg-white/[0.03] flex-wrap gap-2">
             <div className="flex items-center gap-4">
               <div className="flex items-center gap-1.5">
                 <div className="w-2.5 h-2.5 rounded-full bg-[#4ecf8e] animate-pulse" />
@@ -138,10 +138,10 @@ export default function CommandCenterPreview() {
                     initial={{ opacity: 0, y: 10 }}
                     animate={isInView ? { opacity: 1, y: 0 } : {}}
                     transition={{ delay: 0.1, duration: 0.4 }}
-                    className="p-5 rounded-lg bg-white/[0.04] border border-white/[0.06]"
+                    className="p-3 sm:p-5 rounded-lg bg-white/[0.04] border border-white/[0.06]"
                   >
-                    <div className="text-[10px] font-mono text-[rgba(200,220,228,0.3)] uppercase mb-1">{stat.label}</div>
-                    <div className={`text-xl font-bold ${stat.color}`}>{stat.value}</div>
+                    <div className="text-[9px] sm:text-[10px] font-mono text-[rgba(200,220,228,0.3)] uppercase mb-1">{stat.label}</div>
+                    <div className={`text-base sm:text-xl font-bold ${stat.color}`}>{stat.value}</div>
                     <div className="text-[9px] font-mono text-[rgba(200,220,228,0.2)] mt-0.5">{stat.sub}</div>
                   </motion.div>
                 ))}
@@ -169,17 +169,17 @@ export default function CommandCenterPreview() {
                 initial={{ opacity: 0 }}
                 animate={isInView ? { opacity: 1 } : {}}
                 transition={{ delay: 0.4, duration: 0.5 }}
-                className="grid grid-cols-3 gap-3"
+                className="grid grid-cols-1 sm:grid-cols-3 gap-3"
               >
                 {[
                   { label: 'Machine Health Scores', value: '87.4%', sub: '42 machines · 3 warning', color: 'text-[#4ecf8e]', bar: '87.4%', barColor: 'bg-[#4ecf8e]' },
                   { label: 'Failure Probability', value: '12.3%', sub: 'Below threshold', color: 'text-[#e87040]', bar: '12.3%', barColor: 'bg-[#e87040]' },
                   { label: 'Prediction Accuracy', value: '96.7%', sub: '+0.4% vs last week', color: 'text-[rgba(200,220,228,0.85)]', bar: '96.7%', barColor: 'bg-[#1a7a9a]' },
                 ].map((m) => (
-                  <div key={m.label} className="p-5 rounded-lg bg-white/[0.04] border border-white/[0.06]">
-                    <div className="flex items-center justify-between mb-2">
-                      <span className="text-[10px] font-mono text-[rgba(200,220,228,0.3)] uppercase">{m.label}</span>
-                      <span className={`text-sm font-bold ${m.color}`}>{m.value}</span>
+                  <div key={m.label} className="p-3 sm:p-5 rounded-lg bg-white/[0.04] border border-white/[0.06]">
+                    <div className="flex items-center justify-between mb-2 gap-2">
+                      <span className="text-[9px] sm:text-[10px] font-mono text-[rgba(200,220,228,0.3)] uppercase">{m.label}</span>
+                      <span className={`text-sm font-bold ${m.color} whitespace-nowrap`}>{m.value}</span>
                     </div>
                     <div className="h-1.5 bg-white/[0.06] rounded-full overflow-hidden">
                       <motion.div
